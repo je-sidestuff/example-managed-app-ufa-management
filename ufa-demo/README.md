@@ -9,6 +9,9 @@ Demo projects for example-managed-app, in the layout the UFA Demo Studio
   the robot (ianar) opens the running app on port 3710 and presses **Say
   Hello**. That capture needs local-representative with this app managed, the
   robot, and Chrome on the node (`capture.dtt.yaml`).
+- `say-goodbye`: a demo of the **Say Goodbye** button. Pitch, script and a first
+  interpretation (narration, title cards and a robot capture of the page, as
+  in `hello-world`). Moved here from example-managed-app.
 
 The page's button and text are dark on a light ground because the robot reads
 the screen and can't read white text on a coloured button.

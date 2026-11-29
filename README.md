@@ -11,3 +11,33 @@ for production use.
 
 The app being managed lives in
 [example-managed](https://github.com/je-sidestuff/example-managed).
+
+## Use
+
+Give LR this repo, not the app: in the system tab's dev-repo panel, type
+`../example-managed-app-ufa-management` and press **managed app**, or send
+`__system:watch-external-app ../example-managed-app-ufa-management`.
+
+LR clones this repo, reads `ufa-management.yaml`, clones the app it `manages`
+at `../example-managed`, and registers it as a managed app (id
+`example-managed`), pulling both on every poll.
+
+## What it declares
+
+`ufa-management.yaml`:
+
+- **manages:** `https://github.com/je-sidestuff/example-managed.git`, branch
+  `main`, checked out at `../example-managed`.
+- **nature:** `web-ui`.
+- **ports:** `frontend` on **3100** (the one to open) and `backend` on
+  **5100**. These differ from simple-flask-react-base's 3000/5000, so both
+  example apps can run on one node.
+
+LR starts the app with `make run` and waits for both ports to answer.
+
+## Demo
+
+`ufa-demo/hello-world` is a hello-world demo in the layout the UFA Demo Studio
+uses: pitch, script and a first interpretation (narration clips, title cards,
+and a live recording in which the robot opens the app and presses **Say
+Hello**). See `ufa-demo/README.md` for loading it into Demo v2.

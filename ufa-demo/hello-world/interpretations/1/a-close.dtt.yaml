@@ -1,0 +1,19 @@
+# Audio element a-close: narration, one Polly clip. Mode: assert.
+
+variables:
+  seed:
+    default: "1"
+    help: the rendition's seed; names the clip
+  play:
+    default: "false"
+    help: play the clip out loud on the node as it is made
+
+localrep.polly.clips:
+  select:
+    name: hello-world-a-close-${{var.seed}}
+  alias: clip
+  assert:
+    play: ${{var.play}}
+    text: |
+      To try it yourself, run make build, then make run, and open the page on
+      port three thousand one hundred. Hello, world.

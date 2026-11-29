@@ -1,12 +1,12 @@
 # ufa-demo
 
-Demo projects for example-managed, in the layout the UFA Demo Studio
+Demo projects for example-managed-app, in the layout the UFA Demo Studio
 (demo-studio in AI-evo1-spiral) uses: one directory per demo, each with
 `pitch/`, `script/`, `interpretations/`, `renditions/` and `renders/`.
 
 - `hello-world`: a "hello world" for the Go app. Pitch, script and a first
   interpretation: narration clips, title cards, and a live recording in which
-  the robot (ianar) opens the running app on port 3100 and presses **Say
+  the robot (ianar) opens the running app on port 3710 and presses **Say
   Hello**. That capture needs local-representative with this app managed, the
   robot, and Chrome on the node (`capture.dtt.yaml`).
 

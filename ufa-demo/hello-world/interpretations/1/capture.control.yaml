@@ -32,7 +32,7 @@ actions:
     controls:
       - name: app
         label: Managed app
-        default: example-managed
+        default: example-managed-app
     do:
       - {op: ensure-managed-app, app: "{{app}}", save_as: url}
   - id: dtt-hw-open
@@ -70,11 +70,11 @@ actions:
 sequences:
   - id: dtt-hw-capture
     name: "Hello, world: the robot works the page"
-    description: Bring example-managed up if need be, have the robot open it and press Say Hello, with this node's screen recorded while the robot works.
+    description: Bring example-managed-app up if need be, have the robot open it and press Say Hello, with this node's screen recorded while the robot works.
     controls:
       - name: app
         label: Managed app
-        default: example-managed
+        default: example-managed-app
         help: the managed app's id on this node
       - name: zoom
         label: Zoom keys

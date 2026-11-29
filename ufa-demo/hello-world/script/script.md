@@ -1,13 +1,13 @@
 # Hello, world
 
-A short "hello world" for example-managed: a Go backend, a small web page, and
+A short "hello world" for example-managed-app: a Go backend, a small web page, and
 how to run them. Three sections, each a narration over a card or a recording.
 
 ## Opening
 
 ```audio
 id: a-open
-text: Hello, world. This is example-managed, a deliberately simple app written in Go. It exists to show how an app is managed and driven through the United Federation of Agents.
+text: Hello, world. This is example-managed-app, a deliberately simple app written in Go. It exists to show how an app is managed and driven through the United Federation of Agents.
 ```
 
 ```visual

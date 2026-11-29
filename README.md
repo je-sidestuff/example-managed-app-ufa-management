@@ -10,7 +10,7 @@ demonstrate how UFA interacts with a managed app; it is not meant
 for production use.
 
 The app being managed lives in
-[example-managed](https://github.com/je-sidestuff/example-managed).
+[example-managed-app](https://github.com/je-sidestuff/example-managed-app).
 
 ## Use
 
@@ -19,18 +19,18 @@ Give LR this repo, not the app: in the system tab's dev-repo panel, type
 `__system:watch-external-app ../example-managed-app-ufa-management`.
 
 LR clones this repo, reads `ufa-management.yaml`, clones the app it `manages`
-at `../example-managed`, and registers it as a managed app (id
-`example-managed`), pulling both on every poll.
+at `../example-managed-app`, and registers it as a managed app (id
+`example-managed-app`), pulling both on every poll.
 
 ## What it declares
 
 `ufa-management.yaml`:
 
-- **manages:** `https://github.com/je-sidestuff/example-managed.git`, branch
-  `main`, checked out at `../example-managed`.
+- **manages:** `https://github.com/je-sidestuff/example-managed-app.git`, branch
+  `main`, checked out at `../example-managed-app`.
 - **nature:** `web-ui`.
-- **ports:** `frontend` on **3100** (the one to open) and `backend` on
-  **5100**. These differ from simple-flask-react-base's 3000/5000, so both
+- **ports:** `frontend` on **3710** (the one to open) and `backend` on
+  **5710**. These differ from simple-flask-react-base's 3000/5000, so both
   example apps can run on one node.
 
 LR starts the app with `make run` and waits for both ports to answer.

@@ -16,6 +16,6 @@ localrep.polly.clips:
   assert:
     play: ${{var.play}}
     text: |
-      Hello, world. This is example-managed, a deliberately simple app written
+      Hello, world. This is example-managed-app, a deliberately simple app written
       in Go. It exists to show how an app is managed and driven through the
       United Federation of Agents.

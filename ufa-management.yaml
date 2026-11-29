@@ -1,24 +1,24 @@
-# The management repo for example-managed: what a United Federation of
+# The management repo for example-managed-app: what a United Federation of
 # Agents local-representative needs to know to manage it, kept out of the
 # app's own repo. Register this repo with LR's "managed app" and LR checks
 # out and manages the app it names below.
 # Read by local-representative/extmanage.go (AI-evo1-spiral); see its
 # docs/ManagedApplications.md "Management adapter repos".
 manages:
-  repo: https://github.com/je-sidestuff/example-managed.git
+  repo: https://github.com/je-sidestuff/example-managed-app.git
   branch: main
-  path: ../example-managed
+  path: ../example-managed-app
 nature: web-ui
 # Ports differ from simple-flask-react-base's (3000/5000) so both example
 # apps can run on one node.
 ports:
   - name: frontend
-    port: 3100
+    port: 3710
     protocol: http
     open: true
     path: /
     about: the Go frontend server (frontend/main.go); serves the page and proxies /api to the backend
   - name: backend
-    port: 5100
+    port: 5710
     protocol: http
     about: the Go API (backend/), reached by the frontend's /api proxy

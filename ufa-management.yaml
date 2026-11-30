@@ -22,3 +22,14 @@ ports:
     port: 5710
     protocol: http
     about: the Go API (backend/), reached by the frontend's /api proxy
+# How the demo tab's content map (local-representative's protosurf) reads the
+# app: pick "example-managed-app" beside "self" to see its code volume.
+surface:
+  about: a Go backend API and a Go frontend server with one static page
+  roles:
+    - path: backend/
+      role: service
+    - path: frontend/main.go
+      role: service
+    - path: frontend/static/
+      role: frontend

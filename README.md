@@ -33,6 +33,13 @@ at `../example-managed-app`, and registers it as a managed app (id
   **5710**. These differ from simple-flask-react-base's 3000/5000, so both
   example apps can run on one node.
 
+- **surface:** how the demo tab's content map reads the app. In the demo tab's
+  map view, choose `example-managed-app` in the target selector (default
+  `self`) to see the app's code volume; `about` is shown under the map and
+  `roles` give paths a system role where the map's own rules would guess
+  wrong (e.g. Go files under `frontend/` are service code, the static page is
+  frontend).
+
 LR starts the app with `make run` and waits for both ports to answer.
 
 ## Demo

@@ -1,0 +1,9 @@
+title: Change theme
+about: The visitor switches the app between its light and dark themes from the Settings page.
+actor: visitor
+steps:
+  - choose Settings in the main menu
+  - press Change Theme
+  - see the whole app change theme, and the Settings page name it
+code:
+  - frontend/static/index.html

@@ -1,0 +1,21 @@
+# Audio element a-page: narration, one Polly clip. Mode: assert.
+
+variables:
+  seed:
+    default: "1"
+    help: the rendition's seed; names the clip
+  play:
+    default: "false"
+    help: play the clip out loud on the node as it is made
+
+localrep.polly.clips:
+  select:
+    name: menu-tour-a-page-${{var.seed}}
+  alias: clip
+  assert:
+    play: ${{var.play}}
+    text: |
+      The Greetings page shows first, and its entry in the menu is marked as
+      the current one. Press Pictures: only the gallery shows, and the mark
+      moves. Press Settings: the theme page replaces it. Press Greetings to
+      come back, and the page is just as it was left.

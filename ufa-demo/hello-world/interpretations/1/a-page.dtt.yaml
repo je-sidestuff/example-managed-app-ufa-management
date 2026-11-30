@@ -1,0 +1,20 @@
+# Audio element a-page: narration, one Polly clip. Mode: assert.
+
+variables:
+  seed:
+    default: "1"
+    help: the rendition's seed; names the clip
+  play:
+    default: "false"
+    help: play the clip out loud on the node as it is made
+
+localrep.polly.clips:
+  select:
+    name: hello-world-a-page-${{var.seed}}
+  alias: clip
+  assert:
+    play: ${{var.play}}
+    text: |
+      The app is a small web page with one button, Say Hello. Press it and the
+      page asks the Go backend for a greeting, then shows it, along with a
+      count of how many greetings have been given.

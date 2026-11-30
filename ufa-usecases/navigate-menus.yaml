@@ -5,3 +5,5 @@ steps:
   - find the main menu above the page
   - press the name of a page
   - see only that page, with its menu entry marked as current
+code:
+  - frontend/static/index.html

@@ -60,7 +60,27 @@ for its detail.
 | View pictures | `view-pictures.yaml` | |
 | Change theme | `change-theme.yaml` | `remember-theme` |
 
-Nothing yet links a use case to the code that serves it.
+### Links to code and to demos (declared only)
+
+- **Use case → code.** A use case file may carry a `code:` list of project
+  paths (a file, or a directory with a trailing `/`) that implement it. Anyone,
+  person or agent, may declare them; nothing confirms them yet. Selecting a
+  use case (or an area) on the maps tab picks its code (and that of everything
+  beneath it) out on the code map.
+- **Demo → use case.** Declared in the demo alone, in
+  `ufa-demo/<demo>/project.json`'s `"usecases"` array of use-case ids, for demo
+  V2 projects of this same app. The maps tab's demo map lists the demos with
+  their use cases, and the use cases no demo declares.
+
+| demo | use cases it declares |
+|---|---|
+| `hello-world` | say-hello |
+| `say-goodbye` | say-goodbye |
+| `menu-tour` | navigate-menus |
+| `picture-gallery` | navigate-menus, view-pictures |
+| `dark-mode` | navigate-menus, change-theme, remember-theme |
+
+`say-greetings` itself, a parent, has no demo of its own.
 
 ## Demo
 

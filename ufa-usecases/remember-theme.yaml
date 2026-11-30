@@ -7,3 +7,5 @@ steps:
   - reload the page
   - see the app open in the theme chosen
 notes: Kept in the browser's own storage; the backend knows nothing of it.
+code:
+  - frontend/static/index.html

@@ -5,3 +5,7 @@ steps:
   - choose Pictures in the main menu
   - look at the pictures (hills, boat, lighthouse), each with a caption
 notes: Needs Navigate menus to reach the page.
+code:
+  - frontend/static/index.html
+  - frontend/static/pictures/
+  - frontend/main.go

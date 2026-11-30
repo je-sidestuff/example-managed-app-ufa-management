@@ -5,3 +5,6 @@ parent: say-greetings
 steps:
   - press Say Goodbye
   - read the greeting line change to the backend's answer and count
+code:
+  - backend/server.go
+  - frontend/static/index.html

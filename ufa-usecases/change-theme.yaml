@@ -5,3 +5,5 @@ steps:
   - choose Settings in the main menu
   - press Change Theme
   - see the whole app change theme, and the Settings page name it
+code:
+  - frontend/static/index.html

@@ -1,0 +1,18 @@
+# Audio element a-close: narration, one Polly clip. Mode: assert.
+
+variables:
+  seed:
+    default: "1"
+    help: the rendition's seed; names the clip
+  play:
+    default: "false"
+    help: play the clip out loud on the node as it is made
+
+localrep.polly.clips:
+  select:
+    name: menu-tour-a-close-${{var.seed}}
+  alias: clip
+  assert:
+    play: ${{var.play}}
+    text: |
+      One menu, three pages, one shown at a time. That is the main menu.

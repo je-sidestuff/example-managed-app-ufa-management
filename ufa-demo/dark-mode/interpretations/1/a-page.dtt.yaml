@@ -1,0 +1,22 @@
+# Audio element a-page: narration, one Polly clip. Mode: assert.
+
+variables:
+  seed:
+    default: "1"
+    help: the rendition's seed; names the clip
+  play:
+    default: "false"
+    help: play the clip out loud on the node as it is made
+
+localrep.polly.clips:
+  select:
+    name: dark-mode-a-page-${{var.seed}}
+  alias: clip
+  assert:
+    play: ${{var.play}}
+    text: |
+      Choose Settings in the main menu. The page names the current theme,
+      light. Press Change Theme and the whole app turns dark, and the page now
+      names dark. Reload the browser page, and the app opens dark, because the
+      browser kept the choice. Press Change Theme again to restore the light
+      theme.

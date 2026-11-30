@@ -1,0 +1,7 @@
+title: Say hello
+about: The visitor presses Say Hello; the backend answers with a hello from the Go backend and the greeting count.
+actor: visitor
+parent: say-greetings
+steps:
+  - press Say Hello
+  - read the greeting line change to the backend's answer and count

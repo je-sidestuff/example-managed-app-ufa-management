@@ -1,0 +1,9 @@
+title: Remember the theme
+about: The browser keeps the chosen theme, so the app opens in it next time.
+actor: visitor
+parent: change-theme
+steps:
+  - change the theme
+  - reload the page
+  - see the app open in the theme chosen
+notes: Kept in the browser's own storage; the backend knows nothing of it.

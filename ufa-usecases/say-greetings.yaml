@@ -1,0 +1,8 @@
+title: Say greetings
+about: A visitor greets the app, or takes leave of it, and the app answers through its backend and keeps count.
+actor: visitor
+steps:
+  - open the Greetings page (the page the app opens on)
+  - press a greeting button
+  - read the answer, with how many of that kind the backend has given
+notes: The two buttons are the use case's branches, below it on the map.

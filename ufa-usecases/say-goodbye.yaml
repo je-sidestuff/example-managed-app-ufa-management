@@ -1,0 +1,7 @@
+title: Say goodbye
+about: The visitor presses Say Goodbye; the backend answers with a goodbye from the Go backend and the farewell count.
+actor: visitor
+parent: say-greetings
+steps:
+  - press Say Goodbye
+  - read the greeting line change to the backend's answer and count

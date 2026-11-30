@@ -1,0 +1,7 @@
+title: View pictures
+about: The visitor looks at the gallery of pictures on the Pictures page.
+actor: visitor
+steps:
+  - choose Pictures in the main menu
+  - look at the pictures (hills, boat, lighthouse), each with a caption
+notes: Needs Navigate menus to reach the page.

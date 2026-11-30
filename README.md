@@ -42,6 +42,26 @@ at `../example-managed-app`, and registers it as a managed app (id
 
 LR starts the app with `make run` and waits for both ports to answer.
 
+## Use cases
+
+`ufa-usecases/` breaks the app's content surface out by what it is *for*,
+orthogonal to the code-volume map. Mapping content to use cases takes
+understanding, so it is written by hand (by a person or an agent that has read
+the app), one YAML file per use case: `title`, `about`, `actor`, `steps`,
+`notes`, and an optional `parent` (another file's name without `.yaml`) that
+nests it under that use case. The demo tab's use-case map (below the code map,
+same target selector) draws them as a mind map around the app; click a node
+for its detail.
+
+| use case | file | children |
+|---|---|---|
+| Say greetings | `say-greetings.yaml` | `say-hello`, `say-goodbye` |
+| Navigate menus | `navigate-menus.yaml` | |
+| View pictures | `view-pictures.yaml` | |
+| Change theme | `change-theme.yaml` | `remember-theme` |
+
+Nothing yet links a use case to the code that serves it.
+
 ## Demo
 
 `ufa-demo/hello-world` is a hello-world demo in the layout the UFA Demo Studio

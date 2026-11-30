@@ -1,0 +1,7 @@
+title: Navigate menus
+about: The visitor moves between the app's pages -- Greetings, Pictures, Settings -- with the main menu, which shows one page at a time and marks the current one.
+actor: visitor
+steps:
+  - find the main menu above the page
+  - press the name of a page
+  - see only that page, with its menu entry marked as current
